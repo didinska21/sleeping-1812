@@ -13,3 +13,12 @@ cat /output/entry.txt
 
 `main.py` creates `/output` if needed and writes the entry to
 `/output/entry.txt`.
+
+## Why this line
+
+The excuse is meeting-specific rather than a tired office cliche: the
+sleeper was taking minutes in their sleep, page one records the one
+decision everyone wanted ('we agreed to finish early'), and the final
+clause lands the punch — waking up just in time to second the motion. It
+sounds like something a caught worker could actually blurt out, stays
+clean and everyday, and avoids the saturated alarm/traffic/bed cluster.
